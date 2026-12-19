@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 170" width="800" height="170" role="img" aria-labelledby="title desc">
+  <title id="title">A two-minute sign-in timeline</title>
+  <desc id="desc">In this simulation, mira has five failed sign-in attempts followed by a successful login from the same address at 10:02 UTC.</desc>
+  <rect width="800" height="170" rx="14" fill="#101c2e"/>
+  <g font-family="Consolas, 'Liberation Mono', monospace" font-size="19">
+    <text x="30" y="36" fill="#f0f6ff" font-weight="bold">mira<tspan fill="#9eb3cc" font-weight="normal">  /  192.0.2.5</tspan></text>
+    <text x="770" y="36" text-anchor="end" fill="#b5c8dd" font-size="17" letter-spacing="1">SIMULATED LOGINS · UTC</text>
+    <path d="M30 55H770" stroke="#304257"/>
+    <path d="M64 70v49 M232 70v49 M400 70v49 M568 70v49 M736 70v49" stroke="#546780" stroke-dasharray="3 4"/>
+    <path d="M64 95H736" stroke="#627891" stroke-width="2"/>
+    <path d="M624 95H736" stroke="#5eead4" stroke-width="3"/>
+    <g fill="#b5c8dd" text-anchor="middle" font-size="18">
+      <text x="64" y="148">10:00:00</text>
+      <text x="232" y="148">10:00:30</text>
+      <text x="400" y="148">10:01:00</text>
+      <text x="568" y="148">10:01:30</text>
+      <text x="736" y="148">10:02:00</text>
+    </g>
+    <g stroke="#ffb87d" stroke-width="2.6" stroke-linecap="round" fill="#402e29">
+      <g transform="translate(69.6 95)"><circle r="13"/><path d="M-4.5 -4.5L4.5 4.5M4.5 -4.5L-4.5 4.5"/></g>
+      <g transform="translate(120.0 95)"><circle r="13"/><path d="M-4.5 -4.5L4.5 4.5M4.5 -4.5L-4.5 4.5"/></g>
+      <g transform="translate(400.0 95)"><circle r="13"/><path d="M-4.5 -4.5L4.5 4.5M4.5 -4.5L-4.5 4.5"/></g>
+      <g transform="translate(467.2 95)"><circle r="13"/><path d="M-4.5 -4.5L4.5 4.5M4.5 -4.5L-4.5 4.5"/></g>
+      <g transform="translate(624.0 95)"><circle r="13"/><path d="M-4.5 -4.5L4.5 4.5M4.5 -4.5L-4.5 4.5"/></g>
+    </g>
+    <g transform="translate(736 95)">
+      <circle r="21" fill="#5eead4" opacity=".14"/>
+      <circle r="14" fill="#5eead4"/>
+      <path d="M-6 0L-2 4L6 -5" stroke="#0b3440" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>
